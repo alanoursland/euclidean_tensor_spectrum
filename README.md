@@ -51,9 +51,9 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **1.4** [Crossing Wires Force Euclidean Geometry](chapters/01-spectral-geometry/04-crossing-wires-and-cat0.md) `Draft` *(shifted crossing identity, norm rigidity / parallelogram law, CAT(0) Hadamard spectral spaces, filling rectangles & cubes)*
 
 ### Unit 2: Part I (cont.) — Mean Width & Hilbert Space
-- **2.1** [Copying a Common Label & Submodularity](chapters/02-mean-width-hilbert/01-copying-labels-and-submodularity.md) `Skeleton` *(quadratic degeneration, submodularity of $\delta$, Behrend's 3-AP-free set $\to$ half-perimeter bound)*
-- **2.2** [The Mean-Width Law](chapters/02-mean-width-hilbert/02-the-mean-width-law.md) `Skeleton` *(support functions, Gaussian mean width $W(K)$, Minkowski sums, segments & triangles, density on the sphere)*
-- **2.3** [From Finite Flats to Hilbert Space](chapters/02-mean-width-hilbert/03-from-flats-to-hilbert-space.md) `Skeleton` *(Gaussian random projections, Poincaré variance concentration, polar decomposition, isometry-invariant prices, sharpness of $\sqrt{t^2+u^2}$)*
+- **2.1** [Copying a Common Label & Submodularity](chapters/02-mean-width-hilbert/01-copying-labels-and-submodularity.md) `Draft` *(quadratic degeneration, submodularity of $\delta$, Behrend's 3-AP-free set $\to$ half-perimeter bound)*
+- **2.2** [The Mean-Width Law](chapters/02-mean-width-hilbert/02-the-mean-width-law.md) `Draft` *(support functions, Gaussian mean width $W(K)$, Minkowski sums, segments & triangles, density on the sphere)*
+- **2.3** [From Finite Flats to Hilbert Space](chapters/02-mean-width-hilbert/03-from-flats-to-hilbert-space.md) `Draft` *(Gaussian random projections, Poincaré variance concentration, polar decomposition, isometry-invariant prices, sharpness of $\sqrt{t^2+u^2}$)*
 
 ### Unit 3: Part II — When There Are Too Few Euclidean Directions
 - **3.1** [Field Transfer & Cube Exclusion](chapters/03-cube-exclusion-routing/01-field-transfer-and-cube-exclusion.md) `Skeleton` *(reducing to $\mathbb{F}_p$, maximal flat dimension $k$, uniform exclusion of the $(k+1)$-cube)*
