@@ -56,11 +56,11 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **2.3** [From Finite Flats to Hilbert Space](chapters/02-mean-width-hilbert/03-from-flats-to-hilbert-space.md) `Draft` *(Gaussian random projections, Poincaré variance concentration, polar decomposition, isometry-invariant prices, sharpness of $\sqrt{t^2+u^2}$)*
 
 ### Unit 3: Part II — When There Are Too Few Euclidean Directions
-- **3.1** [Field Transfer & Cube Exclusion](chapters/03-cube-exclusion-routing/01-field-transfer-and-cube-exclusion.md) `Skeleton` *(reducing to $\mathbb{F}_p$, maximal flat dimension $k$, uniform exclusion of the $(k+1)$-cube)*
-- **3.2** [Port Graphs: Nonlinear Expanders](chapters/03-cube-exclusion-routing/02-port-graphs-nonlinear-expanders.md) `Skeleton` *(Grassmannian gap from cube exclusion, Mendel–Naor Poincaré inequalities, balanced replacement products)*
-- **3.3** [Borrowed Wires (Catalysts) & Tagged Permutations](chapters/03-cube-exclusion-routing/03-catalysts-and-tagged-permutations.md) `Skeleton` *(trivalent bit networks, $\operatorname{Tag}(h,w)$, catalytic gap $D$, Substitution Lemma)*
-- **3.4** [Adaptive Probing & Multidirectional Routing](chapters/03-cube-exclusion-routing/04-adaptive-probing-and-routing.md) `Skeleton` *(catalyst axes as coordinate rulers, Fenchel duality & Bregman divergence, routing protocols)*
-- **3.5** [Almost-Linear Tagged Permutations](chapters/03-cube-exclusion-routing/05-almost-linear-tagged-permutations.md) `Skeleton` *(gap amplification via AKS/Batcher/RAM trace checking, pruning, radix-packing induction $\to r_* = 0$)*
+- **3.1** [Field Transfer & Cube Exclusion](chapters/03-cube-exclusion-routing/01-field-transfer-and-cube-exclusion.md) `Draft` *(reducing to $\mathbb{F}_p$, maximal flat dimension $k$, uniform exclusion of the $(k+1)$-cube)*
+- **3.2** [Port Graphs: Nonlinear Expanders](chapters/03-cube-exclusion-routing/02-port-graphs-nonlinear-expanders.md) `Draft` *(Grassmannian gap from cube exclusion, Mendel–Naor Poincaré inequalities, balanced replacement products)*
+- **3.3** [Borrowed Wires (Catalysts) & Tagged Permutations](chapters/03-cube-exclusion-routing/03-catalysts-and-tagged-permutations.md) `Draft` *(trivalent bit networks, $\operatorname{Tag}(h,w)$, catalytic gap $D$, Substitution Lemma)*
+- **3.4** [Adaptive Probing & Multidirectional Routing](chapters/03-cube-exclusion-routing/04-adaptive-probing-and-routing.md) `Draft` *(catalyst axes as coordinate rulers, Fenchel duality & Bregman divergence, routing protocols)*
+- **3.5** [Almost-Linear Tagged Permutations](chapters/03-cube-exclusion-routing/05-almost-linear-tagged-permutations.md) `Draft` *(gap amplification via AKS/Batcher/RAM trace checking, pruning, radix-packing induction $\to r_* = 0$)*
 
 ### Unit 4: Part III — Compression, the Spectral Lens, and Diagonalization
 - **4.1** [Motifs and Wire-Network Compression](chapters/04-compression-diagonalization/01-motifs-and-network-compression.md) `Skeleton` *(compiling CAT(0) inequalities into wire identities, the 6-party $31/16 < 2$ motif, port-graph degree refresh)*
