@@ -40,9 +40,9 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 *(Status key: `Skeleton` = hierarchical outline & pseudo-text planned; `Draft` = full prose + figures written.)*
 
 ### Unit 0: Foundations & Orientation
-- **0.1** [Tensors as Wires and Networks](chapters/00-foundations/01-tensors-as-wires-and-networks.md) `Skeleton` *(wires, shared labels, contractions, local restrictions)*
-- **0.2** [Strassen's Asymptotic Spectrum](chapters/00-foundations/02-strassens-asymptotic-spectrum.md) `Skeleton` *(spectral points, direct vs. ordinary sums, the 4-corner square counterexample, power-and-log)*
-- **0.3** [Reading Guide & Visual Roadmap](chapters/00-foundations/03-reading-guide-and-roadmap.md) `Skeleton` *(how Parts I, II, and III connect)*
+- **0.1** [Tensors as Wires and Networks](chapters/00-foundations/01-tensors-as-wires-and-networks.md) `Draft` *(wires, shared labels, contractions, local restrictions)*
+- **0.2** [Strassen's Asymptotic Spectrum](chapters/00-foundations/02-strassens-asymptotic-spectrum.md) `Draft` *(spectral points, direct vs. ordinary sums, the 4-corner square counterexample, power-and-log)*
+- **0.3** [Reading Guide & Visual Roadmap](chapters/00-foundations/03-reading-guide-and-roadmap.md) `Draft` *(how Parts I, II, and III connect)*
 
 ### Unit 1: Part I — From Algebra to Nonpositive Curvature
 - **1.1** [The Calculus of Spectral Prices](chapters/01-spectral-geometry/01-calculus-of-spectral-prices.md) `Skeleton` *(wire pseudometrics, triangle inequality, spanning-tree & transport bounds, subset normalization, Zariski closure)*
@@ -72,10 +72,10 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **5.1** [Turning Spectral Prices into Lower Bounds](chapters/05-applications/01-lower-bounds-and-applications.md) `Skeleton` *(comparing tensors against networks; conceptual tour of matrix multiplication, sunflowers, and arithmetic circuits)*
 
 ### Appendices
-- **Appendix A:** [Linear Algebra & Multi-Index Arrays](appendices/A-linear-algebra-refresher.md) `Skeleton` *(Tier 1 refresher)*
-- **Appendix B:** [Discrete Math & Asymptotics](appendices/B-discrete-math-asymptotics.md) `Skeleton` *(Tier 1 refresher)*
-- **Appendix C:** [Probability & Gaussians](appendices/C-probability-and-gaussians.md) `Skeleton` *(Tier 1 refresher)*
-- **Appendix D:** [Core CS Theory & Diagonalization](appendices/D-core-cs-theory-refresher.md) `Skeleton` *(Tier 1 refresher)*
+- **Appendix A:** [Linear Algebra & Multi-Index Arrays](appendices/A-linear-algebra-refresher.md) `Draft` *(Tier 1 refresher)*
+- **Appendix B:** [Discrete Math & Asymptotics](appendices/B-discrete-math-asymptotics.md) `Draft` *(Tier 1 refresher)*
+- **Appendix C:** [Probability & Gaussians](appendices/C-probability-and-gaussians.md) `Draft` *(Tier 1 refresher)*
+- **Appendix D:** [Core CS Theory & Diagonalization](appendices/D-core-cs-theory-refresher.md) `Draft` *(Tier 1 refresher)*
 - **Appendix E:** [Just-in-Time Pure Math Toolboxes](appendices/E-math-toolboxes.md) `Skeleton` *(Tier 2: exterior algebra, compactness/Hahn–Banach, CAT(0) spaces, convex geometry, Bregman divergence)*
 - **Appendix F:** [Notation & Glossary](appendices/F-glossary.md) `Skeleton`
 
