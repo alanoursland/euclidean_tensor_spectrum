@@ -79,6 +79,23 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **Appendix E:** [Just-in-Time Pure Math Toolboxes](appendices/E-math-toolboxes.md) `Draft` *(Tier 2: exterior algebra, compactness/Hahn–Banach, CAT(0) spaces, convex geometry, Bregman divergence)*
 - **Appendix F:** [Notation & Glossary](appendices/F-glossary.md) `Draft`
 
+### Worked Exercise Solutions
+- [Unit 0 Solutions](exercises/00-foundations-solutions.md) *(Chapters 0.1–0.2)*
+- [Unit 1 Solutions](exercises/01-spectral-geometry-solutions.md) *(Chapters 1.1–1.4)*
+- [Unit 2 Solutions](exercises/02-mean-width-hilbert-solutions.md) *(Chapters 2.1–2.3)*
+- [Unit 3 Solutions](exercises/03-cube-exclusion-routing-solutions.md) *(Chapters 3.1–3.5)*
+- [Unit 4 Solutions](exercises/04-compression-diagonalization-solutions.md) *(Chapters 4.1–4.4)*
+
+---
+
+## Reproducing the Figures
+
+All 24 diagrams in `figures/` are generated with `matplotlib` + `numpy`. To regenerate them all in one command:
+
+```sh
+python scripts/generate_all_figures.py
+```
+
 ---
 
 ## Repository Structure
