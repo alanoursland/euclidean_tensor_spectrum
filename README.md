@@ -63,13 +63,13 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **3.5** [Almost-Linear Tagged Permutations](chapters/03-cube-exclusion-routing/05-almost-linear-tagged-permutations.md) `Draft` *(gap amplification via AKS/Batcher/RAM trace checking, pruning, radix-packing induction $\to r_* = 0$)*
 
 ### Unit 4: Part III — Compression, the Spectral Lens, and Diagonalization
-- **4.1** [Motifs and Wire-Network Compression](chapters/04-compression-diagonalization/01-motifs-and-network-compression.md) `Skeleton` *(compiling CAT(0) inequalities into wire identities, the 6-party $31/16 < 2$ motif, port-graph degree refresh)*
-- **4.2** [Exact Descent with Tagged-Permutation Gates](chapters/04-compression-diagonalization/02-exact-descent-with-tag-gates.md) `Skeleton` *(batching copies, Leighton's column sort, shrinking interior size by $h^a$)*
-- **4.3** [The Spectral Lens & Amortized Simulation](chapters/04-compression-diagonalization/03-spectral-lens-and-amortized-simulation.md) `Skeleton` *(splicing catalyst rails on a $k$-grid to far-away foci, the Lens Estimate, amortized size $V/(\log V)^A$)*
-- **4.4** [The Diagonal Contradiction](chapters/04-compression-diagonalization/04-the-diagonal-contradiction.md) `Skeleton` *(universal weighted RAM ticks, distributing the accelerated trace, self-reference $Z(a) = \widehat{Z}(a) + I \implies H(I) < H(I)$)*
+- **4.1** [Motifs and Wire-Network Compression](chapters/04-compression-diagonalization/01-motifs-and-network-compression.md) `Draft` *(compiling CAT(0) inequalities into wire identities, the 6-party $31/16 < 2$ motif, port-graph degree refresh)*
+- **4.2** [Exact Descent with Tagged-Permutation Gates](chapters/04-compression-diagonalization/02-exact-descent-with-tag-gates.md) `Draft` *(batching copies, Leighton's column sort, shrinking interior size by $h^a$)*
+- **4.3** [The Spectral Lens & Amortized Simulation](chapters/04-compression-diagonalization/03-spectral-lens-and-amortized-simulation.md) `Draft` *(splicing catalyst rails on a $k$-grid to far-away foci, the Lens Estimate, amortized size $V/(\log V)^A$)*
+- **4.4** [The Diagonal Contradiction](chapters/04-compression-diagonalization/04-the-diagonal-contradiction.md) `Draft` *(universal weighted RAM ticks, distributing the accelerated trace, self-reference $Z(a) = \widehat{Z}(a) + I \implies H(I) < H(I)$)*
 
 ### Unit 5: Applications & Big Picture
-- **5.1** [Turning Spectral Prices into Lower Bounds](chapters/05-applications/01-lower-bounds-and-applications.md) `Skeleton` *(comparing tensors against networks; conceptual tour of matrix multiplication, sunflowers, and arithmetic circuits)*
+- **5.1** [Turning Spectral Prices into Lower Bounds](chapters/05-applications/01-lower-bounds-and-applications.md) `Draft` *(comparing tensors against networks; conceptual tour of matrix multiplication, sunflowers, and arithmetic circuits)*
 
 ### Appendices
 - **Appendix A:** [Linear Algebra & Multi-Index Arrays](appendices/A-linear-algebra-refresher.md) `Draft` *(Tier 1 refresher)*
@@ -77,7 +77,7 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **Appendix C:** [Probability & Gaussians](appendices/C-probability-and-gaussians.md) `Draft` *(Tier 1 refresher)*
 - **Appendix D:** [Core CS Theory & Diagonalization](appendices/D-core-cs-theory-refresher.md) `Draft` *(Tier 1 refresher)*
 - **Appendix E:** [Just-in-Time Pure Math Toolboxes](appendices/E-math-toolboxes.md) `Draft` *(Tier 2: exterior algebra, compactness/Hahn–Banach, CAT(0) spaces, convex geometry, Bregman divergence)*
-- **Appendix F:** [Notation & Glossary](appendices/F-glossary.md) `Skeleton`
+- **Appendix F:** [Notation & Glossary](appendices/F-glossary.md) `Draft`
 
 ---
 
