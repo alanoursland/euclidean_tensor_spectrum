@@ -45,10 +45,10 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **0.3** [Reading Guide & Visual Roadmap](chapters/00-foundations/03-reading-guide-and-roadmap.md) `Draft` *(how Parts I, II, and III connect)*
 
 ### Unit 1: Part I — From Algebra to Nonpositive Curvature
-- **1.1** [The Calculus of Spectral Prices](chapters/01-spectral-geometry/01-calculus-of-spectral-prices.md) `Skeleton` *(wire pseudometrics, triangle inequality, spanning-tree & transport bounds, subset normalization, Zariski closure)*
-- **1.2** [Strassen's Comparison & Geodesic Extension](chapters/01-spectral-geometry/02-strassen-comparison-and-geodesics.md) `Skeleton` *(strict spectral comparison, inserting midpoints, star duality)*
-- **1.3** [Moving Indices with Exterior Algebra](chapters/01-spectral-geometry/03-moving-indices-exterior-algebra.md) `Skeleton` *(the identity $D_j L_i + L_i D_j = \delta_{ij} I$, single-index log-convexity, joint convexity, Busemann convexity)*
-- **1.4** [Crossing Wires Force Euclidean Geometry](chapters/01-spectral-geometry/04-crossing-wires-and-cat0.md) `Skeleton` *(shifted crossing identity, norm rigidity / parallelogram law, CAT(0) Hadamard spectral spaces, filling rectangles & cubes)*
+- **1.1** [The Calculus of Spectral Prices](chapters/01-spectral-geometry/01-calculus-of-spectral-prices.md) `Draft` *(wire pseudometrics, triangle inequality, spanning-tree & transport bounds, subset normalization, Zariski closure)*
+- **1.2** [Strassen's Comparison & Geodesic Extension](chapters/01-spectral-geometry/02-strassen-comparison-and-geodesics.md) `Draft` *(strict spectral comparison, inserting midpoints, star duality)*
+- **1.3** [Moving Indices with Exterior Algebra](chapters/01-spectral-geometry/03-moving-indices-exterior-algebra.md) `Draft` *(the identity $D_j L_i + L_i D_j = \delta_{ij} I$, single-index log-convexity, joint convexity, Busemann convexity)*
+- **1.4** [Crossing Wires Force Euclidean Geometry](chapters/01-spectral-geometry/04-crossing-wires-and-cat0.md) `Draft` *(shifted crossing identity, norm rigidity / parallelogram law, CAT(0) Hadamard spectral spaces, filling rectangles & cubes)*
 
 ### Unit 2: Part I (cont.) — Mean Width & Hilbert Space
 - **2.1** [Copying a Common Label & Submodularity](chapters/02-mean-width-hilbert/01-copying-labels-and-submodularity.md) `Skeleton` *(quadratic degeneration, submodularity of $\delta$, Behrend's 3-AP-free set $\to$ half-perimeter bound)*
@@ -76,7 +76,7 @@ This book is written for readers with a solid **undergraduate CS or Math** found
 - **Appendix B:** [Discrete Math & Asymptotics](appendices/B-discrete-math-asymptotics.md) `Draft` *(Tier 1 refresher)*
 - **Appendix C:** [Probability & Gaussians](appendices/C-probability-and-gaussians.md) `Draft` *(Tier 1 refresher)*
 - **Appendix D:** [Core CS Theory & Diagonalization](appendices/D-core-cs-theory-refresher.md) `Draft` *(Tier 1 refresher)*
-- **Appendix E:** [Just-in-Time Pure Math Toolboxes](appendices/E-math-toolboxes.md) `Skeleton` *(Tier 2: exterior algebra, compactness/Hahn–Banach, CAT(0) spaces, convex geometry, Bregman divergence)*
+- **Appendix E:** [Just-in-Time Pure Math Toolboxes](appendices/E-math-toolboxes.md) `Draft` *(Tier 2: exterior algebra, compactness/Hahn–Banach, CAT(0) spaces, convex geometry, Bregman divergence)*
 - **Appendix F:** [Notation & Glossary](appendices/F-glossary.md) `Skeleton`
 
 ---
